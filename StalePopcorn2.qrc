@@ -1,0 +1,16 @@
+<RCC>
+    <qresource>
+        <file>StalePopcorn2.qmlproject</file>
+        <file>StalePopcorn2/Constants.qml</file>
+        <file>StalePopcorn2/EventListModel.qml</file>
+        <file>StalePopcorn2/EventListSimulator.qml</file>
+        <file>StalePopcorn2/qmldir</file>
+        <file>StalePopcorn2Content/App.qml</file>
+        <file>StalePopcorn2Content/Constants.qml</file>
+        <file>StalePopcorn2Content/MovieCard.ui.qml</file>
+        <file>StalePopcorn2Content/Screen01.ui.qml</file>
+        <file>StalePopcorn2Content/Screen02.ui.qml</file>
+        <file>StalePopcorn2Content/qmldir</file>
+        <file>qtquickcontrols2.conf</file>
+    </qresource>
+</RCC>

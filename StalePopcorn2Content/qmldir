@@ -1,0 +1,6 @@
+module StalePopcorn2Content
+Screen01 1.0 Screen01.ui.qml
+Constants 1.0 Constants.qml
+MovieCard 1.0 MovieCard.ui.qml
+EventListSimulator 1.0 EventListSimulator.qml
+EventListModel 1.0 EventListModel.qml
